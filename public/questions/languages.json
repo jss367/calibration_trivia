@@ -310,7 +310,7 @@
         ]
     },
     {
-        "question": "Which language is the closest living relative of English?",
+        "question": "Which of these languages is the closest living relative of English?",
         "correctAnswer": "Frisian",
         "options": [
             "German",
