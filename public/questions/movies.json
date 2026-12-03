@@ -330,13 +330,13 @@
         ]
     },
     {
-        "question": "What is the name of the filming technique where scenes are shot in sequence order, rarely used due to cost?",
-        "correctAnswer": "Shooting in continuity",
+        "question": "Which film won the first Academy Award for Outstanding Picture (the first Best Picture)?",
+        "correctAnswer": "Wings",
         "options": [
-            "Chronological filming",
-            "Sequential production",
-            "Shooting in continuity",
-            "Linear capture"
+            "The Jazz Singer",
+            "Sunrise",
+            "The Broadway Melody",
+            "Wings"
         ]
     },
     {
@@ -360,7 +360,7 @@
         ]
     },
     {
-        "question": "Which cinematographer shot 'Roger Deakins' films including 'Blade Runner 2049' and '1917', winning multiple Oscars?",
+        "question": "Which cinematographer shot 'Blade Runner 2049' and '1917', winning an Oscar for both?",
         "correctAnswer": "Roger Deakins",
         "options": [
             "Emmanuel Lubezki",
@@ -380,12 +380,12 @@
         ]
     },
     {
-        "question": "Which Danish filmmaker founded the Dogme 95 movement and directed 'Melancholia' and 'Dancer in the Dark'?",
+        "question": "Which Danish director made 'Melancholia' and 'Dancer in the Dark' and co-founded the Dogme 95 movement?",
         "correctAnswer": "Lars von Trier",
         "options": [
-            "Thomas Vinterberg",
             "Lars von Trier",
             "Nicolas Winding Refn",
+            "Thomas Vinterberg",
             "Susanne Bier"
         ]
     },
@@ -400,13 +400,13 @@
         ]
     },
     {
-        "question": "Which Akira Kurosawa film inspired George Lucas's 'Star Wars' and was remade as 'The Magnificent Seven'?",
+        "question": "Which 1954 Akira Kurosawa film was remade in Hollywood as 'The Magnificent Seven'?",
         "correctAnswer": "Seven Samurai",
         "options": [
             "Yojimbo",
             "Seven Samurai",
-            "Rashomon",
-            "The Hidden Fortress"
+            "The Hidden Fortress",
+            "Rashomon"
         ]
     },
     {
@@ -430,13 +430,13 @@
         ]
     },
     {
-        "question": "What technique did director Terrence Malick use extensively in 'The Tree of Life', filming actors during unscripted moments?",
-        "correctAnswer": "Capturing organic moments",
+        "question": "Which director made the 'Dollars Trilogy' starring Clint Eastwood?",
+        "correctAnswer": "Sergio Leone",
         "options": [
-            "Improvisation",
-            "Capturing organic moments",
-            "Vérité style",
-            "Method filming"
+            "John Ford",
+            "Sam Peckinpah",
+            "Sergio Corbucci",
+            "Sergio Leone"
         ]
     },
     {
@@ -475,7 +475,7 @@
         "options": [
             "Tracking shot",
             "Oner (single take)",
-            "Sequence shot",
+            "Establishing shot",
             "Master shot"
         ]
     },

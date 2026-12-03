@@ -110,7 +110,7 @@
         ]
     },
     {
-        "question": "Which school of economic thought focuses on the role of institutions in shaping economic behaviour and maintains that modern economies should develop effective institutions to support the workings of markets?",
+        "question": "Which school of economic thought focuses on the role of institutions in shaping economic behavior and maintains that modern economies should develop effective institutions to support the workings of markets?",
         "correctAnswer": "Institutional economics",
         "options": [
             "Neoclassical economics",
@@ -360,13 +360,13 @@
         ]
     },
     {
-        "question": "In a Ramsey optimal taxation framework with heterogeneous agents, what condition ensures that long-run capital taxes should converge to zero?",
-        "correctAnswer": "The government has access to non-distorting lump-sum taxes or transfers",
+        "question": "What does the Chamley-Judd result say about the optimal long-run tax on capital income in a standard infinite-horizon Ramsey model?",
+        "correctAnswer": "It should be zero",
         "options": [
-            "The government has access to non-distorting lump-sum taxes or transfers",
-            "The elasticity of labor supply is perfectly inelastic",
-            "The intertemporal elasticity of substitution equals one",
-            "The economy features complete markets for idiosyncratic risk"
+            "It should be zero",
+            "It should equal the labor income tax rate",
+            "It should equal the discount rate",
+            "It should be 100%"
         ]
     },
     {

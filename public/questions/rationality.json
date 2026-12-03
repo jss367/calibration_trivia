@@ -10,13 +10,13 @@
         ]
     },
     {
-        "question": "What concept from LessWrong discusses the idea that one can't purposefully make oneself believe something one knows isn't true?",
+        "question": "In Yudkowsky's 'dragon in the garage' example, what LessWrong concept describes professing a belief while not expecting the experiences it predicts?",
         "correctAnswer": "Belief in belief",
         "options": [
+            "Cached thoughts",
             "Belief in belief",
-            "Sunk cost fallacy",
-            "Bayesian probability",
-            "Roko's Basilisk"
+            "Bottom line thinking",
+            "Sunk cost fallacy"
         ]
     },
     {
@@ -30,23 +30,23 @@
         ]
     },
     {
-        "question": "Which blog on rationality is known for hosting 'open threads' where readers can discuss anything they want?",
-        "correctAnswer": "SlateStarCodex / Astral Codex Ten",
+        "question": "Scott Alexander wrote which blog before it relaunched as Astral Codex Ten?",
+        "correctAnswer": "Slate Star Codex",
         "options": [
             "LessWrong",
             "Overcoming Bias",
-            "SlateStarCodex / Astral Codex Ten",
-            "RationalWiki"
+            "Marginal Revolution",
+            "Slate Star Codex"
         ]
     },
     {
-        "question": "In HPMOR, who teaches Harry Potter about rationality?",
-        "correctAnswer": "Petunia and Michael Evans-Verres",
+        "question": "Who wrote 'Harry Potter and the Methods of Rationality'?",
+        "correctAnswer": "Eliezer Yudkowsky",
         "options": [
-            "Albus Dumbledore",
-            "Severus Snape",
-            "Petunia and Michael Evans-Verres",
-            "Hermione Granger"
+            "Scott Alexander",
+            "Nick Bostrom",
+            "Eliezer Yudkowsky",
+            "Robin Hanson"
         ]
     },
     {
@@ -80,13 +80,13 @@
         ]
     },
     {
-        "question": "What term, popularized by Eliezer Yudkowsky, refers to the idea that everything in the universe operates according to the laws of physics, including the mind?",
-        "correctAnswer": "Materialism",
+        "question": "Which phrase says that beliefs are representations of reality, not reality itself?",
+        "correctAnswer": "The map is not the territory",
         "options": [
-            "Materialism",
-            "Determinism",
-            "Naturalism",
-            "Realism"
+            "The medium is the message",
+            "The map is not the territory",
+            "The ends justify the means",
+            "The proof is in the pudding"
         ]
     },
     {
@@ -120,13 +120,13 @@
         ]
     },
     {
-        "question": "Who co-founded LessWrong along with Eliezer Yudkowsky?",
-        "correctAnswer": "Robin Hanson",
+        "question": "LessWrong grew out of which blog, co-authored by Eliezer Yudkowsky and Robin Hanson?",
+        "correctAnswer": "Overcoming Bias",
         "options": [
-            "Scott Alexander",
-            "Robin Hanson",
-            "Nick Bostrom",
-            "Paul Graham"
+            "Slate Star Codex",
+            "Marginal Revolution",
+            "Freakonomics",
+            "Overcoming Bias"
         ]
     },
     {
@@ -250,13 +250,13 @@
         ]
     },
     {
-        "question": "What term describes the tendency to favor information that supports what we already believe?",
-        "correctAnswer": "Confirmation bias",
+        "question": "Which thought experiment imagines an AI told to make as many paperclips as possible?",
+        "correctAnswer": "Paperclip maximizer",
         "options": [
-            "Anchoring bias",
-            "Confirmation bias",
-            "Selection bias",
-            "Attribution bias"
+            "Trolley problem",
+            "Chinese room",
+            "Grey goo",
+            "Paperclip maximizer"
         ]
     },
     {
@@ -297,6 +297,76 @@
             "Apophenia",
             "Clustering illusion",
             "Pattern matching"
+        ]
+    },
+    {
+        "question": "What law says that when a measure becomes a target, it ceases to be a good measure?",
+        "correctAnswer": "Goodhart's law",
+        "options": [
+            "Parkinson's law",
+            "Hofstadter's law",
+            "Murphy's law",
+            "Goodhart's law"
+        ]
+    },
+    {
+        "question": "What term describes ignoring general prior probabilities in favor of specific information?",
+        "correctAnswer": "Base rate neglect",
+        "options": [
+            "Gambler's fallacy",
+            "Regression fallacy",
+            "Base rate neglect",
+            "Planning fallacy"
+        ]
+    },
+    {
+        "question": "In Tversky and Kahneman's 'Linda problem', which fallacy leads people to rate 'bank teller and feminist' as more likely than 'bank teller'?",
+        "correctAnswer": "Conjunction fallacy",
+        "options": [
+            "Anchoring",
+            "Conjunction fallacy",
+            "Base rate neglect",
+            "Gambler's fallacy"
+        ]
+    },
+    {
+        "question": "Who wrote 'Thinking, Fast and Slow'?",
+        "correctAnswer": "Daniel Kahneman",
+        "options": [
+            "Richard Thaler",
+            "Steven Pinker",
+            "Daniel Kahneman",
+            "Dan Ariely"
+        ]
+    },
+    {
+        "question": "In Bayesian updating, what is P(H|E), the probability of a hypothesis after seeing evidence, called?",
+        "correctAnswer": "Posterior probability",
+        "options": [
+            "Marginal likelihood",
+            "Likelihood",
+            "Prior probability",
+            "Posterior probability"
+        ]
+    },
+    {
+        "question": "In the standard three-door Monty Hall problem, what is the probability of winning the car if you switch?",
+        "correctAnswer": "2/3",
+        "options": [
+            "3/4",
+            "1/3",
+            "2/3",
+            "1/2"
+        ]
+    },
+    {
+        "question": "What does it mean for a forecaster to be well calibrated?",
+        "correctAnswer": "About 70% of the things they call 70% likely actually happen",
+        "options": [
+            "They always predict probabilities near 50%",
+            "About 70% of the things they call 70% likely actually happen",
+            "They update their beliefs as rarely as possible",
+            "They are right about every prediction"
         ]
     }
 ]

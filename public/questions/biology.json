@@ -1,12 +1,12 @@
 [
     {
-        "question": "Which of these is not a part of the human cell?",
-        "correctAnswer": "Cortex",
+        "question": "Which of these is not found in a typical human cell?",
+        "correctAnswer": "Chloroplast",
         "options": [
             "Mitochondria",
-            "Ribosome",
             "Nucleus",
-            "Cortex"
+            "Ribosome",
+            "Chloroplast"
         ]
     },
     {
@@ -270,12 +270,12 @@
         ]
     },
     {
-        "question": "In canonical Wnt signaling, which kinase in the destruction complex phosphorylates \u03b2-catenin to mark it for degradation?",
-        "correctAnswer": "GSK-3\u03b2",
+        "question": "In canonical Wnt signaling, which kinase in the destruction complex phosphorylates β-catenin to mark it for degradation?",
+        "correctAnswer": "GSK-3β",
         "options": [
             "Protein kinase A",
             "mTORC1",
-            "GSK-3\u03b2",
+            "GSK-3β",
             "Cyclin-dependent kinase 1"
         ]
     },
@@ -294,9 +294,79 @@
         "correctAnswer": "Activation-induced cytidine deaminase",
         "options": [
             "Uracil-DNA glycosylase",
-            "DNA polymerase \u03b7",
+            "DNA polymerase η",
             "Activation-induced cytidine deaminase",
             "Recombination activating gene 1"
+        ]
+    },
+    {
+        "question": "How many chromosomes does a typical human somatic cell have?",
+        "correctAnswer": "46",
+        "options": [
+            "23",
+            "44",
+            "46",
+            "48"
+        ]
+    },
+    {
+        "question": "Which organelle is the main site of protein synthesis?",
+        "correctAnswer": "Ribosome",
+        "options": [
+            "Smooth endoplasmic reticulum",
+            "Golgi apparatus",
+            "Lysosome",
+            "Ribosome"
+        ]
+    },
+    {
+        "question": "Which enzyme joins Okazaki fragments on the lagging strand during DNA replication?",
+        "correctAnswer": "DNA ligase",
+        "options": [
+            "DNA ligase",
+            "Primase",
+            "Helicase",
+            "Topoisomerase"
+        ]
+    },
+    {
+        "question": "Which type of RNA carries amino acids to the ribosome?",
+        "correctAnswer": "tRNA",
+        "options": [
+            "mRNA",
+            "tRNA",
+            "rRNA",
+            "siRNA"
+        ]
+    },
+    {
+        "question": "What is the term for an organism's complete set of genetic material?",
+        "correctAnswer": "Genome",
+        "options": [
+            "Phenotype",
+            "Genotype",
+            "Karyotype",
+            "Genome"
+        ]
+    },
+    {
+        "question": "Which part of the brain coordinates balance and fine motor control?",
+        "correctAnswer": "Cerebellum",
+        "options": [
+            "Thalamus",
+            "Hippocampus",
+            "Cerebellum",
+            "Medulla oblongata"
+        ]
+    },
+    {
+        "question": "Which scientist is known as the father of genetics for his experiments with pea plants?",
+        "correctAnswer": "Gregor Mendel",
+        "options": [
+            "Thomas Hunt Morgan",
+            "Francis Crick",
+            "Gregor Mendel",
+            "Charles Darwin"
         ]
     }
 ]

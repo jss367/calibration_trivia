@@ -360,13 +360,13 @@
         ]
     },
     {
-        "question": "Who was the Russian leader at the time of the 1917 Bolshevik Revolution?",
+        "question": "Who led the Bolshevik Party during the October Revolution of 1917?",
         "correctAnswer": "Vladimir Lenin",
         "options": [
             "Joseph Stalin",
+            "Leon Trotsky",
             "Vladimir Lenin",
-            "Nicholas II",
-            "Leon Trotsky"
+            "Alexander Kerensky"
         ]
     },
     {
@@ -500,13 +500,13 @@
         ]
     },
     {
-        "question": "Which empire was known for its road system that stretched over 14,000 miles?",
+        "question": "Which empire built the Qhapaq Ñan road network across the Andes?",
         "correctAnswer": "Inca Empire",
         "options": [
-            "Roman Empire",
+            "Ottoman Empire",
             "Mongol Empire",
-            "Inca Empire",
-            "Ottoman Empire"
+            "Roman Empire",
+            "Inca Empire"
         ]
     },
     {
@@ -540,13 +540,13 @@
         ]
     },
     {
-        "question": "What was the capital of the Byzantine Empire after the fall of Constantinople?",
-        "correctAnswer": "No capital (Empire collapsed)",
+        "question": "Which empire's capital fell to Ottoman Sultan Mehmed II in 1453?",
+        "correctAnswer": "Byzantine Empire",
         "options": [
-            "Rome",
-            "Athens",
-            "No capital (Empire collapsed)",
-            "Alexandria"
+            "Holy Roman Empire",
+            "Mughal Empire",
+            "Byzantine Empire",
+            "Sasanian Empire"
         ]
     },
     {
@@ -630,13 +630,13 @@
         ]
     },
     {
-        "question": "Which treaty ended the Thirty Years' War and established principles of state sovereignty?",
-        "correctAnswer": "Peace of Westphalia",
+        "question": "Which 1494 treaty divided newly found lands outside Europe between Spain and Portugal?",
+        "correctAnswer": "Treaty of Tordesillas",
         "options": [
-            "Treaty of Utrecht",
+            "Treaty of Ghent",
             "Peace of Westphalia",
             "Treaty of Tordesillas",
-            "Treaty of Vienna"
+            "Treaty of Utrecht"
         ]
     },
     {
