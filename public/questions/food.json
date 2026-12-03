@@ -70,13 +70,13 @@
         ]
     },
     {
-        "question": "Sushi is a traditional food from which country?",
-        "correctAnswer": "Japan",
+        "question": "Which spice, the dried stigma of a crocus flower, is the most expensive by weight?",
+        "correctAnswer": "Saffron",
         "options": [
-            "China",
-            "Korea",
-            "Japan",
-            "Thailand"
+            "Turmeric",
+            "Saffron",
+            "Cardamom",
+            "Vanilla"
         ]
     },
     {
@@ -220,13 +220,13 @@
         ]
     },
     {
-        "question": "Which country is the origin of the croissant?",
-        "correctAnswer": "Austria",
+        "question": "The croissant descends from which Austrian pastry?",
+        "correctAnswer": "Kipferl",
         "options": [
-            "France",
-            "Austria",
-            "Italy",
-            "Belgium"
+            "Linzer torte",
+            "Krapfen",
+            "Sachertorte",
+            "Kipferl"
         ]
     },
     {
@@ -290,13 +290,73 @@
         ]
     },
     {
-        "question": "Which spice gives curry its characteristic yellow color?",
-        "correctAnswer": "Turmeric",
+        "question": "Which Italian cheese is traditionally used on a Margherita pizza?",
+        "correctAnswer": "Mozzarella",
         "options": [
-            "Saffron",
-            "Turmeric",
-            "Cumin",
-            "Paprika"
+            "Parmesan",
+            "Ricotta",
+            "Mozzarella",
+            "Gorgonzola"
+        ]
+    },
+    {
+        "question": "What is the main ingredient of traditional tofu?",
+        "correctAnswer": "Soybeans",
+        "options": [
+            "Chickpeas",
+            "Rice",
+            "Soybeans",
+            "Wheat"
+        ]
+    },
+    {
+        "question": "Which sticky, fermented soybean dish is a traditional Japanese breakfast food?",
+        "correctAnswer": "Natto",
+        "options": [
+            "Natto",
+            "Miso",
+            "Tofu",
+            "Tempeh"
+        ]
+    },
+    {
+        "question": "Which Mexican sauce, often made with chiles and sometimes chocolate, is served over turkey or chicken?",
+        "correctAnswer": "Mole",
+        "options": [
+            "Mole",
+            "Guacamole",
+            "Pico de gallo",
+            "Salsa verde"
+        ]
+    },
+    {
+        "question": "Which thin pastry dough is layered to make baklava?",
+        "correctAnswer": "Phyllo",
+        "options": [
+            "Choux",
+            "Phyllo",
+            "Puff pastry",
+            "Shortcrust"
+        ]
+    },
+    {
+        "question": "Which country produces the most coffee in the world?",
+        "correctAnswer": "Brazil",
+        "options": [
+            "Vietnam",
+            "Ethiopia",
+            "Colombia",
+            "Brazil"
+        ]
+    },
+    {
+        "question": "Which compound is responsible for the heat in chili peppers?",
+        "correctAnswer": "Capsaicin",
+        "options": [
+            "Piperine",
+            "Curcumin",
+            "Allicin",
+            "Capsaicin"
         ]
     }
 ]

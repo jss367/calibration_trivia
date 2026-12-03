@@ -50,13 +50,13 @@
         ]
     },
     {
-        "question": "Which sport is known as the 'king of sports'?",
-        "correctAnswer": "Soccer",
+        "question": "Which country won the 2022 FIFA World Cup?",
+        "correctAnswer": "Argentina",
         "options": [
-            "Basketball",
-            "Soccer",
-            "Tennis",
-            "Golf"
+            "Argentina",
+            "Croatia",
+            "Brazil",
+            "France"
         ]
     },
     {
@@ -180,13 +180,13 @@
         ]
     },
     {
-        "question": "Which swimmer has won the most Olympic gold medals?",
-        "correctAnswer": "Michael Phelps",
+        "question": "How many Olympic gold medals did Michael Phelps win in his career?",
+        "correctAnswer": "23",
         "options": [
-            "Mark Spitz",
-            "Michael Phelps",
-            "Ryan Lochte",
-            "Ian Thorpe"
+            "21",
+            "23",
+            "28",
+            "18"
         ]
     },
     {
@@ -347,6 +347,66 @@
             "Shot put",
             "Hammer throw",
             "Javelin throw"
+        ]
+    },
+    {
+        "question": "Which country has won the most Summer Olympic gold medals?",
+        "correctAnswer": "United States",
+        "options": [
+            "Great Britain",
+            "China",
+            "United States",
+            "Soviet Union"
+        ]
+    },
+    {
+        "question": "In which sport is the Ryder Cup contested?",
+        "correctAnswer": "Golf",
+        "options": [
+            "Golf",
+            "Cricket",
+            "Tennis",
+            "Polo"
+        ]
+    },
+    {
+        "question": "Which city hosted the 2016 Summer Olympics?",
+        "correctAnswer": "Rio de Janeiro",
+        "options": [
+            "Beijing",
+            "Tokyo",
+            "London",
+            "Rio de Janeiro"
+        ]
+    },
+    {
+        "question": "How many Grand Slam singles titles did Serena Williams win?",
+        "correctAnswer": "23",
+        "options": [
+            "23",
+            "22",
+            "24",
+            "21"
+        ]
+    },
+    {
+        "question": "How long is the pool used in Olympic swimming competition?",
+        "correctAnswer": "50 meters",
+        "options": [
+            "100 meters",
+            "25 meters",
+            "75 meters",
+            "50 meters"
+        ]
+    },
+    {
+        "question": "How many players per side are on the field in cricket?",
+        "correctAnswer": "11",
+        "options": [
+            "11",
+            "12",
+            "10",
+            "9"
         ]
     }
 ]

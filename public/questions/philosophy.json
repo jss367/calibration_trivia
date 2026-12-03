@@ -200,13 +200,13 @@
         ]
     },
     {
-        "question": "Which Scottish philosopher and economist wrote 'The Wealth of Nations'?",
-        "correctAnswer": "Adam Smith",
+        "question": "Who wrote 'A Treatise of Human Nature'?",
+        "correctAnswer": "David Hume",
         "options": [
-            "Adam Smith",
-            "John Stuart Mill",
-            "David Ricardo",
-            "Karl Marx"
+            "Immanuel Kant",
+            "David Hume",
+            "George Berkeley",
+            "John Locke"
         ]
     },
     {
@@ -280,13 +280,13 @@
         ]
     },
     {
-        "question": "Which ancient Chinese philosopher is known for his doctrine of the 'Golden Mean'?",
-        "correctAnswer": "Confucius",
+        "question": "The 'Doctrine of the Mean' (Zhongyong) is a core text of which Chinese philosophical tradition?",
+        "correctAnswer": "Confucianism",
         "options": [
-            "Laozi",
-            "Confucius",
-            "Sun Tzu",
-            "Zhuangzi"
+            "Daoism",
+            "Confucianism",
+            "Mohism",
+            "Legalism"
         ]
     },
     {

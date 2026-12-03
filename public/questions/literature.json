@@ -270,13 +270,13 @@
         ]
     },
     {
-        "question": "Which author created the character of Atticus Finch?",
-        "correctAnswer": "Harper Lee",
+        "question": "Which Shakespeare play features the characters Beatrice and Benedick?",
+        "correctAnswer": "Much Ado About Nothing",
         "options": [
-            "Mark Twain",
-            "Harper Lee",
-            "John Steinbeck",
-            "Truman Capote"
+            "Twelfth Night",
+            "As You Like It",
+            "Much Ado About Nothing",
+            "The Taming of the Shrew"
         ]
     },
     {
@@ -297,6 +297,66 @@
             "Miguel de Cervantes",
             "Jorge Luis Borges",
             "Federico Garcia Lorca"
+        ]
+    },
+    {
+        "question": "Who wrote the novel 'Beloved'?",
+        "correctAnswer": "Toni Morrison",
+        "options": [
+            "Zora Neale Hurston",
+            "Alice Walker",
+            "Maya Angelou",
+            "Toni Morrison"
+        ]
+    },
+    {
+        "question": "Which novel begins with the line 'Call me Ishmael'?",
+        "correctAnswer": "Moby-Dick",
+        "options": [
+            "Great Expectations",
+            "Adventures of Huckleberry Finn",
+            "Moby-Dick",
+            "Heart of Darkness"
+        ]
+    },
+    {
+        "question": "Who wrote 'Things Fall Apart'?",
+        "correctAnswer": "Chinua Achebe",
+        "options": [
+            "Nadine Gordimer",
+            "Wole Soyinka",
+            "Chinua Achebe",
+            "Ngũgĩ wa Thiong'o"
+        ]
+    },
+    {
+        "question": "Who wrote 'Invisible Man' (1952)?",
+        "correctAnswer": "Ralph Ellison",
+        "options": [
+            "Ralph Ellison",
+            "Langston Hughes",
+            "Richard Wright",
+            "James Baldwin"
+        ]
+    },
+    {
+        "question": "Which Irish author wrote 'Dracula'?",
+        "correctAnswer": "Bram Stoker",
+        "options": [
+            "Oscar Wilde",
+            "Bram Stoker",
+            "Sheridan Le Fanu",
+            "Jonathan Swift"
+        ]
+    },
+    {
+        "question": "In which Dickens novel does Miss Havisham appear?",
+        "correctAnswer": "Great Expectations",
+        "options": [
+            "Oliver Twist",
+            "David Copperfield",
+            "Bleak House",
+            "Great Expectations"
         ]
     }
 ]

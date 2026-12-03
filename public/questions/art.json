@@ -130,13 +130,13 @@
         ]
     },
     {
-        "question": "What art style is characterized by vivid colors, exaggerated motion, and clear, easily understood composition, often used in comic books?",
-        "correctAnswer": "Pop Art",
+        "question": "Which Pop artist is known for comic-strip-style paintings with Ben-Day dots, such as 'Whaam!'?",
+        "correctAnswer": "Roy Lichtenstein",
         "options": [
-            "Art Nouveau",
-            "Pop Art",
-            "Art Deco",
-            "Cubism"
+            "Andy Warhol",
+            "Keith Haring",
+            "Roy Lichtenstein",
+            "Jasper Johns"
         ]
     },
     {
@@ -290,13 +290,73 @@
         ]
     },
     {
-        "question": "What is the term for art that represents objects as they appear in nature without stylization?",
+        "question": "Which 19th-century movement, led by Gustave Courbet, rejected idealized subjects in favor of everyday life?",
         "correctAnswer": "Realism",
         "options": [
-            "Naturalism",
-            "Realism",
-            "Hyperrealism",
-            "Verism"
+            "Romanticism",
+            "Symbolism",
+            "Neoclassicism",
+            "Realism"
+        ]
+    },
+    {
+        "question": "Which artist painted 'Las Meninas'?",
+        "correctAnswer": "Diego Velázquez",
+        "options": [
+            "Francisco Goya",
+            "El Greco",
+            "Bartolomé Murillo",
+            "Diego Velázquez"
+        ]
+    },
+    {
+        "question": "Which Dutch artist painted 'The Night Watch'?",
+        "correctAnswer": "Rembrandt",
+        "options": [
+            "Hieronymus Bosch",
+            "Frans Hals",
+            "Rembrandt",
+            "Johannes Vermeer"
+        ]
+    },
+    {
+        "question": "Which painter created 'The Garden of Earthly Delights'?",
+        "correctAnswer": "Hieronymus Bosch",
+        "options": [
+            "Pieter Bruegel the Elder",
+            "Albrecht Dürer",
+            "Hieronymus Bosch",
+            "Jan van Eyck"
+        ]
+    },
+    {
+        "question": "Which Japanese artist created 'The Great Wave off Kanagawa'?",
+        "correctAnswer": "Katsushika Hokusai",
+        "options": [
+            "Katsushika Hokusai",
+            "Utagawa Hiroshige",
+            "Takashi Murakami",
+            "Kitagawa Utamaro"
+        ]
+    },
+    {
+        "question": "Which Paris museum houses the Mona Lisa?",
+        "correctAnswer": "The Louvre",
+        "options": [
+            "Musée Rodin",
+            "The Louvre",
+            "Centre Pompidou",
+            "Musée d'Orsay"
+        ]
+    },
+    {
+        "question": "Which anonymous street artist created 'Girl with Balloon'?",
+        "correctAnswer": "Banksy",
+        "options": [
+            "Keith Haring",
+            "Shepard Fairey",
+            "Banksy",
+            "Jean-Michel Basquiat"
         ]
     }
 ]

@@ -70,13 +70,13 @@
         ]
     },
     {
-        "question": "What language, spoken in the Middle East, is known for its rich poetic tradition?",
-        "correctAnswer": "Arabic",
+        "question": "Which language has the most second-language speakers in the world?",
+        "correctAnswer": "English",
         "options": [
-            "Hebrew",
-            "Turkish",
-            "Farsi",
-            "Arabic"
+            "English",
+            "Mandarin Chinese",
+            "French",
+            "Hindi"
         ]
     },
     {
@@ -130,23 +130,23 @@
         ]
     },
     {
-        "question": "Which of the following languages has the most native speakers in Africa?",
+        "question": "Which of these languages has the most native speakers in sub-Saharan Africa?",
         "correctAnswer": "Hausa",
         "options": [
-            "Swahili",
             "Yoruba",
             "Hausa",
-            "Amharic"
+            "Amharic",
+            "Swahili"
         ]
     },
     {
-        "question": "What is the only language to use an ideographic writing system that is still in widespread use?",
-        "correctAnswer": "Chinese",
+        "question": "What is the term for a writing system whose symbols each represent a syllable, as in Japanese hiragana and katakana?",
+        "correctAnswer": "Syllabary",
         "options": [
-            "Japanese",
-            "Chinese",
-            "Korean",
-            "Vietnamese"
+            "Syllabary",
+            "Logography",
+            "Abjad",
+            "Alphabet"
         ]
     },
     {
@@ -190,13 +190,13 @@
         ]
     },
     {
-        "question": "Which language is known for having the most grammatical cases, with approximately 15 cases?",
-        "correctAnswer": "Finnish",
+        "question": "How many grammatical cases does Finnish traditionally have?",
+        "correctAnswer": "15",
         "options": [
-            "Russian",
-            "Hungarian",
-            "Finnish",
-            "Latin"
+            "15",
+            "6",
+            "9",
+            "23"
         ]
     },
     {
@@ -216,17 +216,17 @@
             "Mandarin Chinese",
             "Thai",
             "Vietnamese",
-            "Cantonese"
+            "Burmese"
         ]
     },
     {
-        "question": "What is the term for a language that has no native speakers but is used for communication between different groups?",
-        "correctAnswer": "Lingua franca",
+        "question": "What term describes a pidgin that has become the native language of a community?",
+        "correctAnswer": "Creole",
         "options": [
-            "Pidgin",
+            "Dialect",
+            "Jargon",
             "Creole",
-            "Lingua franca",
-            "Vernacular"
+            "Lingua franca"
         ]
     },
     {
@@ -297,6 +297,66 @@
             "Arabic",
             "Greek",
             "Thai"
+        ]
+    },
+    {
+        "question": "Which language family does Hungarian belong to?",
+        "correctAnswer": "Uralic",
+        "options": [
+            "Indo-European",
+            "Uralic",
+            "Slavic",
+            "Turkic"
+        ]
+    },
+    {
+        "question": "Which language is the closest living relative of English?",
+        "correctAnswer": "Frisian",
+        "options": [
+            "German",
+            "Frisian",
+            "Danish",
+            "Dutch"
+        ]
+    },
+    {
+        "question": "Which language is the basis of the national language of the Philippines?",
+        "correctAnswer": "Tagalog",
+        "options": [
+            "Cebuano",
+            "Malay",
+            "Ilocano",
+            "Tagalog"
+        ]
+    },
+    {
+        "question": "Which language is Maltese most closely related to?",
+        "correctAnswer": "Arabic",
+        "options": [
+            "Spanish",
+            "Arabic",
+            "Italian",
+            "Hebrew"
+        ]
+    },
+    {
+        "question": "Which of these languages is known for its click consonants?",
+        "correctAnswer": "Xhosa",
+        "options": [
+            "Yoruba",
+            "Swahili",
+            "Xhosa",
+            "Amharic"
+        ]
+    },
+    {
+        "question": "How many tones does Standard Mandarin have, not counting the neutral tone?",
+        "correctAnswer": "4",
+        "options": [
+            "5",
+            "4",
+            "3",
+            "6"
         ]
     }
 ]

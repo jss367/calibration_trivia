@@ -40,13 +40,13 @@
         ]
     },
     {
-        "question": "What is the name of the search algorithm that is particularly effective for searching through a sparse graph?",
-        "correctAnswer": "A* search algorithm",
+        "question": "Which algorithm finds the shortest paths from a single source in a graph with non-negative edge weights?",
+        "correctAnswer": "Dijkstra's algorithm",
         "options": [
-            "Binary search",
-            "Depth-first search",
-            "Breadth-first search",
-            "A* search algorithm"
+            "Huffman coding",
+            "Prim's algorithm",
+            "Kruskal's algorithm",
+            "Dijkstra's algorithm"
         ]
     },
     {
@@ -100,12 +100,12 @@
         ]
     },
     {
-        "question": "Which algorithm is best known for its application in cryptography for public key exchange?",
-        "correctAnswer": "Diffie-Hellman",
+        "question": "Which protocol, published in 1976, lets two parties establish a shared secret over an insecure channel?",
+        "correctAnswer": "Diffie-Hellman key exchange",
         "options": [
+            "Huffman coding",
             "Dijkstra's algorithm",
-            "Diffie-Hellman",
-            "RSA algorithm",
+            "Diffie-Hellman key exchange",
             "Floyd-Warshall algorithm"
         ]
     },
@@ -260,13 +260,13 @@
         ]
     },
     {
-        "question": "What optimization technique forms the basis of dynamic programming by breaking problems into overlapping subproblems?",
-        "correctAnswer": "Optimal substructure",
+        "question": "Which property of a problem lets dynamic programming save work by reusing the solutions to subproblems that recur?",
+        "correctAnswer": "Overlapping subproblems",
         "options": [
-            "Greedy-choice property",
-            "Optimal substructure",
             "Divide-and-conquer",
-            "Backtracking"
+            "Backtracking",
+            "Greedy-choice property",
+            "Overlapping subproblems"
         ]
     },
     {
@@ -298,6 +298,65 @@
             "Standard Query Logic",
             "System Query Language"
         ]
+    },
+    {
+        "question": "What is the worst-case time complexity of binary search on a sorted array?",
+        "correctAnswer": "O(log n)",
+        "options": [
+            "O(n)",
+            "O(log n)",
+            "O(n log n)",
+            "O(1)"
+        ]
+    },
+    {
+        "question": "What does HTTP status code 404 mean?",
+        "correctAnswer": "Not Found",
+        "options": [
+            "Forbidden",
+            "Moved Permanently",
+            "Internal Server Error",
+            "Not Found"
+        ]
+    },
+    {
+        "question": "Which classic sorting algorithm is stable and guarantees O(n log n) worst-case time?",
+        "correctAnswer": "Merge sort",
+        "options": [
+            "Selection sort",
+            "Heap sort",
+            "Merge sort",
+            "Quick sort"
+        ]
+    },
+    {
+        "question": "Who is credited with inventing the World Wide Web?",
+        "correctAnswer": "Tim Berners-Lee",
+        "options": [
+            "Marc Andreessen",
+            "Tim Berners-Lee",
+            "Linus Torvalds",
+            "Vint Cerf"
+        ]
+    },
+    {
+        "question": "Which problem did Stephen Cook prove NP-complete in 1971?",
+        "correctAnswer": "Boolean satisfiability (SAT)",
+        "options": [
+            "Single-source shortest path",
+            "Boolean satisfiability (SAT)",
+            "Sorting",
+            "The halting problem"
+        ]
+    },
+    {
+        "question": "What does DNS stand for?",
+        "correctAnswer": "Domain Name System",
+        "options": [
+            "Domain Network Service",
+            "Digital Network System",
+            "Dynamic Name Service",
+            "Domain Name System"
+        ]
     }
 ]
-

@@ -70,13 +70,13 @@
         ]
     },
     {
-        "question": "Which musical is set in the French Revolution?",
-        "correctAnswer": "Les Misérables",
+        "question": "Which musical is based on the life of Alexander Hamilton?",
+        "correctAnswer": "Hamilton",
         "options": [
+            "Parade",
+            "1776",
             "Hamilton",
-            "Les Misérables",
-            "Evita",
-            "Cats"
+            "Evita"
         ]
     },
     {
@@ -320,7 +320,7 @@
         ]
     },
     {
-        "question": "Which jazz saxophonist's 1959 album 'Giant Steps' is renowned for its rapidly shifting chord changes?",
+        "question": "Which jazz saxophonist's 1960 album 'Giant Steps' is renowned for its rapidly shifting chord changes?",
         "correctAnswer": "John Coltrane",
         "options": [
             "Sonny Rollins",
@@ -370,23 +370,23 @@
         ]
     },
     {
-        "question": "Which jazz composition is built on a 16-measure AABA form of only two chords (B♭7 and E♭7), encouraging modal improvisation?",
-        "correctAnswer": "Miles Davis's 'So What'",
+        "question": "Which Miles Davis tune from 'Kind of Blue' uses a 32-bar AABA form built on just D Dorian and E-flat Dorian?",
+        "correctAnswer": "'So What'",
         "options": [
-            "John Coltrane's 'Giant Steps'",
-            "Miles Davis's 'So What'",
-            "Duke Ellington's 'Take the 'A' Train'",
-            "Thelonious Monk's 'Round Midnight'"
+            "'Take the A Train'",
+            "'Giant Steps'",
+            "'So What'",
+            "'Round Midnight'"
         ]
     },
     {
-        "question": "Which modern pianist became the first to record all of Franz Liszt's transcriptions of Beethoven's symphonies, inspiring renewed interest in the repertoire?",
-        "correctAnswer": "Idil Biret",
+        "question": "Which composer wrote 'The Rite of Spring'?",
+        "correctAnswer": "Igor Stravinsky",
         "options": [
-            "Vladimir Ashkenazy",
-            "Idil Biret",
-            "Mitsuko Uchida",
-            "Daniel Barenboim"
+            "Maurice Ravel",
+            "Sergei Prokofiev",
+            "Claude Debussy",
+            "Igor Stravinsky"
         ]
     }
 ]

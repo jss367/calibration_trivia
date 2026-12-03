@@ -140,13 +140,13 @@
         ]
     },
     {
-        "question": "In what year was the first manned mission to the moon?",
+        "question": "In what year did the first crewed landing on the Moon take place?",
         "correctAnswer": "1969",
         "options": [
             "1965",
+            "1971",
             "1967",
-            "1969",
-            "1971"
+            "1969"
         ]
     },
     {
@@ -166,7 +166,7 @@
             "Gold",
             "Argon",
             "Silver",
-            "Aluminium"
+            "Aluminum"
         ]
     },
     {
@@ -280,13 +280,13 @@
         ]
     },
     {
-        "question": "What is the term for the minimum amount of energy required to start a nuclear chain reaction?",
+        "question": "What is the term for the minimum mass of fissile material needed to sustain a nuclear chain reaction?",
         "correctAnswer": "Critical mass",
         "options": [
-            "Activation energy",
             "Critical mass",
+            "Threshold mass",
             "Binding energy",
-            "Threshold energy"
+            "Activation energy"
         ]
     },
     {
@@ -297,6 +297,66 @@
             "Pancreas",
             "Kidney",
             "Spleen"
+        ]
+    },
+    {
+        "question": "What is the SI unit of force?",
+        "correctAnswer": "Newton",
+        "options": [
+            "Newton",
+            "Watt",
+            "Pascal",
+            "Joule"
+        ]
+    },
+    {
+        "question": "Which planet has the most known moons as of 2025?",
+        "correctAnswer": "Saturn",
+        "options": [
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+        ]
+    },
+    {
+        "question": "Which element makes up most of the Sun's mass?",
+        "correctAnswer": "Hydrogen",
+        "options": [
+            "Helium",
+            "Carbon",
+            "Hydrogen",
+            "Oxygen"
+        ]
+    },
+    {
+        "question": "How many bones are in a typical adult human body?",
+        "correctAnswer": "206",
+        "options": [
+            "198",
+            "212",
+            "206",
+            "300"
+        ]
+    },
+    {
+        "question": "What is the approximate age of the universe?",
+        "correctAnswer": "13.8 billion years",
+        "options": [
+            "10 billion years",
+            "100 billion years",
+            "13.8 billion years",
+            "4.6 billion years"
+        ]
+    },
+    {
+        "question": "Which scientist discovered penicillin?",
+        "correctAnswer": "Alexander Fleming",
+        "options": [
+            "Robert Koch",
+            "Alexander Fleming",
+            "Louis Pasteur",
+            "Joseph Lister"
         ]
     }
 ]

@@ -36,7 +36,7 @@
             "Flying Squirrel",
             "Sugar Glider",
             "Tree Kangaroo",
-            "Squirrel Glider"
+            "Colugo"
         ]
     },
     {
@@ -200,13 +200,13 @@
         ]
     },
     {
-        "question": "Which small amphibian carries enough tetrodotoxin to fatally poison a human if ingested or handled improperly?",
+        "question": "Which small amphibian carries enough batrachotoxin to fatally poison a human if handled improperly?",
         "correctAnswer": "Golden Poison Dart Frog",
         "options": [
-            "Golden Poison Dart Frog",
-            "Rough-skinned Newt",
             "Surinam Toad",
-            "Axolotl"
+            "Rough-skinned Newt",
+            "Axolotl",
+            "Golden Poison Dart Frog"
         ]
     },
     {
@@ -250,13 +250,13 @@
         ]
     },
     {
-        "question": "Which marine mammal uses echolocation clicks to stun prey, a hunting technique called 'buzzing'?",
+        "question": "Which animal has the largest brain of any animal on Earth?",
         "correctAnswer": "Sperm Whale",
         "options": [
-            "Sperm Whale",
             "Orca",
-            "Bottlenose Dolphin",
-            "Beluga Whale"
+            "African Elephant",
+            "Sperm Whale",
+            "Blue Whale"
         ]
     },
     {
@@ -310,13 +310,13 @@
         ]
     },
     {
-        "question": "Which reptile has a bite force strong enough to crush turtle shells and is native to Central and South America?",
-        "correctAnswer": "Black Caiman",
+        "question": "Which reptile has independently rotating eyes and a prehensile tail?",
+        "correctAnswer": "Chameleon",
         "options": [
-            "Black Caiman",
-            "American Alligator",
-            "Saltwater Crocodile",
-            "Gharial"
+            "Gecko",
+            "Komodo Dragon",
+            "Green Iguana",
+            "Chameleon"
         ]
     },
     {
@@ -327,6 +327,56 @@
             "Moose",
             "Okapi",
             "Bison"
+        ]
+    },
+    {
+        "question": "What is a group of crows called?",
+        "correctAnswer": "A murder",
+        "options": [
+            "A murder",
+            "A conspiracy",
+            "A parliament",
+            "A mob"
+        ]
+    },
+    {
+        "question": "How many hearts does an octopus have?",
+        "correctAnswer": "Three",
+        "options": [
+            "Three",
+            "Two",
+            "Four",
+            "Eight"
+        ]
+    },
+    {
+        "question": "Besides the platypus, which mammal lays eggs?",
+        "correctAnswer": "Echidna",
+        "options": [
+            "Pangolin",
+            "Armadillo",
+            "Tenrec",
+            "Echidna"
+        ]
+    },
+    {
+        "question": "What is the largest living species of lizard?",
+        "correctAnswer": "Komodo Dragon",
+        "options": [
+            "Asian Water Monitor",
+            "Green Iguana",
+            "Perentie",
+            "Komodo Dragon"
+        ]
+    },
+    {
+        "question": "Which bird makes the longest annual migration, traveling roughly pole to pole?",
+        "correctAnswer": "Arctic Tern",
+        "options": [
+            "Snow Goose",
+            "Arctic Tern",
+            "Wandering Albatross",
+            "Bar-tailed Godwit"
         ]
     }
 ]

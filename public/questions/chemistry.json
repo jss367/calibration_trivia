@@ -110,23 +110,23 @@
         ]
     },
     {
-    "question": "What is the term for a substance that changes the rate of a chemical reaction by providing an alternative reaction pathway, while being chemically unchanged at the end of the reaction?",
-    "correctAnswer": "Catalyst",
-    "options": [
-        "Enzyme",
-        "Reactant",
-        "Catalyst",
-        "Solvent"
-    ]
+        "question": "What is the term for a substance that changes the rate of a chemical reaction by providing an alternative reaction pathway, while being chemically unchanged at the end of the reaction?",
+        "correctAnswer": "Catalyst",
+        "options": [
+            "Enzyme",
+            "Reactant",
+            "Catalyst",
+            "Solvent"
+        ]
     },
     {
-        "question": "What is the process by which green plants and some other organisms use sunlight to synthesize foods from carbon dioxide and water?",
-        "correctAnswer": "Photosynthesis",
+        "question": "What is the chemical symbol for tungsten?",
+        "correctAnswer": "W",
         "options": [
-            "Fermentation",
-            "Metabolism",
-            "Respiration",
-            "Photosynthesis"
+            "Tu",
+            "Tn",
+            "W",
+            "T"
         ]
     },
     {
@@ -140,14 +140,14 @@
         ]
     },
     {
-    "question": "What type of chemical reaction involves the exchange of positive and negative ions between two compounds, typically following the pattern AB + CD → AD + CB?",
-    "correctAnswer": "Double displacement reaction",
-    "options": [
-        "Synthesis reaction",
-        "Decomposition reaction",
-        "Single displacement reaction",
-        "Double displacement reaction"
-    ]
+        "question": "What type of chemical reaction involves the exchange of positive and negative ions between two compounds, typically following the pattern AB + CD → AD + CB?",
+        "correctAnswer": "Double displacement reaction",
+        "options": [
+            "Synthesis reaction",
+            "Decomposition reaction",
+            "Single displacement reaction",
+            "Double displacement reaction"
+        ]
     },
     {
         "question": "What is the name of the chemical bond formed by the transfer of electrons from one atom to another?",
@@ -220,13 +220,13 @@
         ]
     },
     {
-        "question": "What is the name for a substance that speeds up a chemical reaction without being consumed?",
-        "correctAnswer": "Catalyst",
+        "question": "What is the most abundant element in the universe?",
+        "correctAnswer": "Hydrogen",
         "options": [
-            "Reagent",
-            "Catalyst",
-            "Solvent",
-            "Inhibitor"
+            "Oxygen",
+            "Helium",
+            "Carbon",
+            "Hydrogen"
         ]
     },
     {
@@ -307,6 +307,76 @@
             "Periods",
             "Families",
             "Series"
+        ]
+    },
+    {
+        "question": "What is the most abundant element in Earth's crust by mass?",
+        "correctAnswer": "Oxygen",
+        "options": [
+            "Aluminum",
+            "Oxygen",
+            "Iron",
+            "Silicon"
+        ]
+    },
+    {
+        "question": "Which metal is liquid at standard temperature and pressure?",
+        "correctAnswer": "Mercury",
+        "options": [
+            "Tin",
+            "Mercury",
+            "Zinc",
+            "Lead"
+        ]
+    },
+    {
+        "question": "Which quantum number describes the shape of an atomic orbital?",
+        "correctAnswer": "Azimuthal (angular momentum) quantum number",
+        "options": [
+            "Azimuthal (angular momentum) quantum number",
+            "Spin quantum number",
+            "Principal quantum number",
+            "Magnetic quantum number"
+        ]
+    },
+    {
+        "question": "Which gas is produced when zinc reacts with hydrochloric acid?",
+        "correctAnswer": "Hydrogen",
+        "options": [
+            "Hydrogen",
+            "Carbon dioxide",
+            "Oxygen",
+            "Chlorine"
+        ]
+    },
+    {
+        "question": "What is Avogadro's number, approximately?",
+        "correctAnswer": "6.022 × 10²³",
+        "options": [
+            "3.14 × 10²³",
+            "9.109 × 10⁻³¹",
+            "6.022 × 10²³",
+            "6.022 × 10⁻²³"
+        ]
+    },
+    {
+        "question": "What is the hybridization of the carbon atom in methane?",
+        "correctAnswer": "sp³",
+        "options": [
+            "sp³d",
+            "sp²",
+            "sp³",
+            "sp"
+        ]
+    },
+    {
+        "question": "Which law states that the pressure of a gas is inversely proportional to its volume at constant temperature?",
+        "correctAnswer": "Boyle's law",
+        "options": [
+            "Charles's law",
+            "Avogadro's law",
+            "Boyle's law",
+            "Gay-Lussac's law"
         ]
     }
 ]
